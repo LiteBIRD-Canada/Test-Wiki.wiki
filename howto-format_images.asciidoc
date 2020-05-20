@@ -1,4 +1,4 @@
-= Imbeded images can be re-sized, captioned, and referenced
+= Embedded images can be re-sized, captioned, and referenced
 
 The Github parser for both Markdown and Asciidoc is a little bit limited regarding things like text and image alignment.
 
