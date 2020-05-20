@@ -43,3 +43,4 @@ Markdown syntax:
 
 == Formatting the images once they have been imported
 
+link:../howto-format_images[Howto: Link Formatting]
