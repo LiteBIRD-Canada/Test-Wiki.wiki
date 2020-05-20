@@ -1,5 +1,8 @@
-[[How to import images | howto-images]]
+Basic How-To Pages:
+* [[How to import images | howto-images]]
+* [[How to internally link pages | howto-crossreference]]
+* [[How to other | howto-other]]
 
-[[How to internally link pages | howto-crossreference]]
+Advanced How-To Pages
+* [[How to upload very large files | howto-lfs]]
 
-[[How to other | howto-other]]
