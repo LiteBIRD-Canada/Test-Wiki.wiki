@@ -1,8 +1,9 @@
+
 = Adding images to wiki pages using just the web-app
 
 (1) Make a folder for your wiki page in the repo so things don't get too cluttered
 
-image::https://github.com/LiteBIRD-Canada/Test-Wiki/blob/master/resources/howto/make_new_folder.png[]
+image::resources/howto/make_new_folder.png[]
 
 (2) Click `Create New File` on the landing page and type in a path to a README (in my cases I used `resources/howto/README.adoc`). I note in the README what wiki pages these files are for.
 
@@ -23,3 +24,6 @@ Markdown syntax:
 ```markdown
 ![](https://github.com/LiteBIRD-Canada/Test-Wiki/blob/master/resources/howto/make_new_folder.png)
 ```
+
+== Formatting the images once they have been imported
+
