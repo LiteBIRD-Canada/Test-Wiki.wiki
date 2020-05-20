@@ -1,22 +1,25 @@
 = Adding images to wiki pages using just the web-app
 
-* Make a folder for your wiki page in the repo so things don't get too cluttered
+(1) Make a folder for your wiki page in the repo so things don't get too cluttered
 
-image::https://github.com/LiteBIRD-Canada/Test-Wiki/blob/master/resources/howto/make_new_folder.png?[]
+image::https://github.com/LiteBIRD-Canada/Test-Wiki/blob/master/resources/howto/make_new_folder.png[]
 
-* Click `Create New File` on the landing page and type in a path to a README (in my cases I used `resources/howto/README.adoc`). I note in the README what wiki pages these files are for.
+(2) Click `Create New File` on the landing page and type in a path to a README (in my cases I used `resources/howto/README.adoc`). I note in the README what wiki pages these files are for.
 
 image::https://github.com/LiteBIRD-Canada/Test-Wiki/blob/master/resources/howto/add_path.png?[]
 
-* Then commit that new file and a folder will be made for you to drag-and-drop photos
+(3) Then commit that new file and a folder will be made for you to drag-and-drop photos
 
 image::https://github.com/LiteBIRD-Canada/Test-Wiki/blob/master/resources/howto/drag_drop.png?[]
 
-* Finally, just copy the URL to that and link to it from within your wiki page
+(4) Finally, just copy the URL to that and link to it from within your wiki page
  
-asciidoc syntax: 
-`image::![](https://github.com/LiteBIRD-Canada/Test-Wiki/blob/master/resources/howto/make_new_folder.png?[])`
+asciidoc syntax:
+```asciidoc
+image::(https://github.com/LiteBIRD-Canada/Test-Wiki/blob/master/resources/howto/make_new_folder.png)[]
+```
 
 Markdown syntax:
-`![](https://github.com/LiteBIRD-Canada/Test-Wiki/blob/master/resources/howto/make_new_folder.png?[])`
-
+```markdown
+![](https://github.com/LiteBIRD-Canada/Test-Wiki/blob/master/resources/howto/make_new_folder.png)
+```
