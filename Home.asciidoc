@@ -21,6 +21,7 @@ Github wiki support: https://help.github.com/en/github/building-a-strong-communi
 
 Asciidoc syntax support: https://asciidoctor.org/docs/asciidoc-writers-guide/
 
+Markdown Cheatsheet: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 
 
