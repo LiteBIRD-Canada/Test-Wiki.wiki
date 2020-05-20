@@ -1,5 +1,5 @@
-[[How to import images | howto/howto-images]]
+[[How to import images | howto-images]]
 
-[[How to internally link pages | howto/howto-crossreference]]
+[[How to internally link pages | howto-crossreference]]
 
-[[How to other | howto/howto-other]]
+[[How to other | howto-other]]
