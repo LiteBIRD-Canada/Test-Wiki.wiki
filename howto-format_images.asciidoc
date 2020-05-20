@@ -1,0 +1,36 @@
+= Imbeded images can be re-sized, captioned, and referenced
+
+The Github parser for both Markdown and Asciidoc is a little bit limited regarding things like text and image alignment.
+
+Image re-sizing, linking, and captioning i find easy to do in asciidoc and annoying in markdown.
+However, Markdown does allow raw HTML, which can be useful if you want additional features.
+
+== Example
+
+.The Winterland Lab Logo
+[#img-logo]
+image::https://github.com/LiteBIRD-Canada/Test-Wiki/wiki/howto/images/mcgil_logo.png[width=300]
+
+Here is a link to <<img-logo>>.
+
+Example Syntax in Asciidoc:
+```asciidoc
+.The Winterland Lab Logo
+[#img-logo]
+image::https://github.com/LiteBIRD-Canada/Test-Wiki/wiki/howto/images/mcgil_logo.png[width=200]
+
+Here is a link to <<img-logo>>.
+```
+
+Example Syntax using Markdown:
+```markdown
+Inline-style:
+
+![](https://github.com/LiteBIRD-Canada/Test-Wiki/wiki/howto/images/mcgil_logo.png)
+
+**Caption**
+
+HTML-style (required for resizing):
+
+<img src="https://github.com/LiteBIRD-Canada/Test-Wiki/wiki/howto/images/mcgil_logo.png" width="250"/>
+```
