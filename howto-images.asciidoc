@@ -4,7 +4,7 @@
 
 image::https://github.com/LiteBIRD-Canada/Test-Wiki/blob/master/resources/howto/make_new_folder.png?[]
 
-* Click *Create New File* on the landing page and type in a path to a README (in my cases I used `resources/howto/README.txt`). I note in the readme what wiki pages these files are fore.
+* Click `Create New File` on the landing page and type in a path to a README (in my cases I used `resources/howto/README.adoc`). I note in the README what wiki pages these files are for.
 
 image::https://github.com/LiteBIRD-Canada/Test-Wiki/blob/master/resources/howto/add_path.png?[]
 
