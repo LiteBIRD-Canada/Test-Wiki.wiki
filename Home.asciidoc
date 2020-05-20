@@ -1,4 +1,12 @@
-= Getting Started
+ifdef::env-github[]
+:imagesdir: https://github.com/LiteBIRD-Canada/Test-Wiki/blob/master/
+endif::[]
+
+:toc:
+:toc-placement!:
+
+
+= What is this Wiki for?
 
 This is a template for a test wiki for the LiteBIRD-Canada collaboration.
 
@@ -6,14 +14,21 @@ WARNING: This wiki is *public* for the purposes of experimentation.
 
 Private wikis are only available with paid subscription. Any documentation made on this wiki can be converted seamlessly to our private wiki if we like it. Until then, keep confidential details off this wiki.
 
-== Editing the wiki
+== TOCs can be automatically generated
 
-This is a git repository and so can be edited locally from cloned copies of the repo and pushed.
-It may also be edited using the github web portal editor. This page is formatted using asciidoc, but many familiar wiki formatting languages are supported.
+toc::[]
 
-== Navigation
+= Topics (in-progress)
 
-To be completed.
+This wiki will focus on assembling useful information for how to navigate and use this wiki format.
+Topics I hope to get it include:
+
+* Editing the wiki locally vs through the web-portal
+* Importing and linking images
+* Cross-referencing internal pages with links
+* LaTeX / Math Support
+* Advanced navigation / organization options
+
 
 == Useful Links
 
