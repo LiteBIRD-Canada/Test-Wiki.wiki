@@ -1,0 +1,15 @@
+
+.The Winterland Lab Logo
+[#img-logo]
+image::https://github.com/LiteBIRD-Canada/Test-Wiki/wiki/howto/images/mcgil_logo.png[width=200]
+
+Here is a link to <<img-logo>>.
+
+Example Syntax:
+----
+.The Winterland Lab Logo
+[#img-logo]
+image::https://github.com/LiteBIRD-Canada/Test-Wiki/wiki/howto/images/mcgil_logo.png[width=200]
+
+Here is a link to <<img-logo>>.
+----

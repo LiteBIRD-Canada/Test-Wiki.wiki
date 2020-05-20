@@ -1,1 +1,0 @@
-[[/howto/images/mcgil_logo.png|ALT TEXT]]
