@@ -5,6 +5,5 @@ This is a github app plugin that renders files with the extension .tex.md to pro
 ## Example usage
 
 Here is the equation for capacitance in a parallel plate capacitor:
-\begin{equation}
-C_\mathrm{par} = \frac{k\epsilon_0 A}{D}\,.
-\end{equation}
+
+$C_\mathrm{par} = \frac{k\epsilon_0 A}{D}\,.$
